@@ -77,7 +77,7 @@ If you use Anaconda, NumPy, Matplotlib and Jupyter are already installed: open t
 ```
 2D-Frame-Solver/
 ├── FrameSolverDirectStiffness.ipynb   # the solver, steps 1 to 11 + checks
-├── figures/                           # example output for the worked example
+├── images/                            # example output for the worked example
 │   ├── 1_geometry.png
 │   ├── 2_reactions.png
 │   ├── 3_BMD.png
@@ -361,7 +361,7 @@ Tolerances are relative to the largest stiffness or reaction, so the checks work
 
 ### Input: L-frame
 
-![Geometry and applied loads](figures/1_geometry.png)
+![Geometry and applied loads](images/1_geometry.png)
 
 | Item | Value |
 | --- | --- |
@@ -399,11 +399,11 @@ MEMBER END FORCES (local axes; kN, kNm)
 All checks passed
 ```
 
-![Support reactions](figures/2_reactions.png)
+![Support reactions](images/2_reactions.png)
 
-![Bending moment diagrams](figures/3_BMD.png)
+![Bending moment diagrams](images/3_BMD.png)
 
-![Shear force diagrams](figures/4_SFD.png)
+![Shear force diagrams](images/4_SFD.png)
 
 The beam carries 16.0 kNm hogging at N1, **31.3 kNm sagging at 2.51 m** from N1, and 59.9 kNm hogging at the wall.
 
